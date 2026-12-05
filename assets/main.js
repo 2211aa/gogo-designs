@@ -48,7 +48,12 @@ const DEFAULT_PRODUCTS = [
   { id: "door-hanging", name: "تعليقة دائرية", category: "ديكور وتعليقات ومراوح", note: "", price: null, from: false, img: "assets/photos/door-hanging.jpg" },
   { id: "feather-fan-v2", name: "مروحة ريش", category: "ديكور وتعليقات ومراوح", note: "", price: null, from: false, img: "assets/photos/feather-fan-v2.jpg" },
   { id: "satin-cloth", name: "قماش ساتان مطبوع", category: "ديكور وتعليقات ومراوح", note: "", price: null, from: false, img: "assets/photos/satin-cloth.jpg" },
-  { id: "baby-set", name: "طقم بيبي", category: "طقم بيبي", note: "", price: null, from: false, img: "assets/photos/baby-set.jpg" }
+  { id: "baby-set", name: "طقم بيبي", category: "طقم بيبي", note: "", price: null, from: false, img: "assets/photos/baby-set.jpg" }, 
+  { id: "cake-topper", name: "توبر كيك أكريليك", category: "ديكور وتعليقات ومراوح", note: "", price: null, from: false, img: "assets/photos/cake-topper.jpg" },
+  { id: "crystal-bouquet", name: "بوكيه كريستال", category: "بوكيهات وورد", note: "", price: null, from: false, img: "assets/photos/crystal-bouquet.jpg" },
+  { id: "name-stand", name: "ستاند اسم أكريليك", category: "ديكور وتعليقات ومراوح", note: "", price: null, from: false, img: "assets/photos/name-stand.jpg" },
+  { id: "red-bouquet", name: "بوكيه ورد أحمر", category: "بوكيهات وورد", note: "", price: null, from: false, img: "assets/photos/red-bouquet.jpg" },
+  { id: "sunflower-frame", name: "برواز عباد شمس", category: "براويز وكتب ودعوات", note: "", price: null, from: false, img: "assets/photos/sunflower-frame.jpg" }
 ];
 
 const CART_KEY = "gogo-cart-v1";
