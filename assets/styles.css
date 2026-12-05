@@ -665,6 +665,74 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--ink-soft);
 }
 
+/* ---------- أفكار للمناسبات ---------- */
+
+.idea-grid {
+  display: grid;
+  gap: clamp(14px, 4vw, 22px);
+  margin-top: clamp(26px, 6vw, 40px);
+}
+
+@media (min-width: 760px) {
+  .idea-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.idea {
+  padding: clamp(20px, 5vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, .55);
+}
+
+.idea h3 { font-size: clamp(19px, 4.6vw, 22px); }
+
+.idea-items {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 7px;
+}
+
+.idea-items li {
+  position: relative;
+  padding-inline-start: 20px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.idea-items li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 3px;
+  top: .85em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: .85;
+}
+
+.ideas-note {
+  max-width: 46ch;
+  margin: clamp(18px, 4vw, 24px) auto 0;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  text-wrap: balance;
+}
+
+/* ---------- مدة التجهيز والتوصيل والدفع ---------- */
+
+.policies { margin-top: clamp(30px, 7vw, 40px); }
+
+.policies h3 {
+  text-align: center;
+  font-size: clamp(18px, 4.4vw, 21px);
+}
+
+.policies .notes { margin-top: 16px; }
+
 /* ---------- Banners ---------- */
 
 .banner-soft {
